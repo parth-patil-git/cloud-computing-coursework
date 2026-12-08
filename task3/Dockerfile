@@ -8,4 +8,4 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 COPY load_generator.py .
 
-CMD ["python", "load_generator.py"]
+CMD ["python", "-u", "load_generator.py"]
